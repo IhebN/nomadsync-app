@@ -86,9 +86,6 @@ Nomadsync is a comprehensive mobile platform that serves as a one-stop solution 
 ### 🎥 Live Demo Video
 [Watch the full demo video](nomadsync-demo.mp4)
 
-### 📄 Technical Documentation
-[Download detailed project report](nomadsync-report.docx)
-
 ### Key Features Showcase
 - **Smart Search**: AI-powered recommendations based on user preferences
 - **Real-time Updates**: Live availability and instant notifications
@@ -159,7 +156,6 @@ Nomadsync is a comprehensive mobile platform that serves as a one-stop solution 
 
 - **Website**: https://nomadsync.app (coming soon)
 - **Demo Video**: [Watch demo](nomadsync-demo.mp4)
-- **Technical Report**: [Download report](nomadsync-report.docx)
 - **Press Kit**: Available upon request
 
 ---
